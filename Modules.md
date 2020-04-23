@@ -1,0 +1,46 @@
+# Modules
+Modules are the core of the web application.
+For example, if you want to display a new page or a small info box, you can develop them as modules and simply integrate them.
+
+### Localization
+In the web application, modules are always stored in the /modules folder. There they are automatically read and loaded by the engine.
+
+### Structure
+A module always has the same structural design. However, the template files and the dependencies can vary.
+
+The folder always has the following structure:
+```
+/yourModule
+    /dependencies
+        /example.js
+        /example.css
+    
+    /templates
+        /example.html
+
+    /config.json
+    /yourModule.php
+```
+
+### Configuration
+The configuration of a module is always defined in the `config.json'.
+The name of the main folder of the module together with the naming convention defined in the configuration file determines the name of the module. With this name the module can be used, retrieved and called later.
+
+The configuration file looks like the following:
+```json
+{
+    "ModuleName":"yourModule",
+    "Developer":"Your Name Here",
+    "Version":"0.0.1",
+    "Entry":"yourModule.php",
+    "EntryClass":"YourModule",
+    "Dependencies":
+    {
+        "box":"module",
+        "https://fonts.googleapis.com/icon?family=Material+Icons":"css",
+        "https://code.getmdl.io/1.3.0/material.indigo-pink.min.css":"css",
+        "https://code.getmdl.io/1.3.0/material.min.js":"js"
+    }
+}
+```
+
