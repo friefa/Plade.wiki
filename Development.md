@@ -64,3 +64,34 @@ class Login extends Module
 }
 ```
 The engine already provides such interfaces and lets you nest modules within each other based on the dependencies. In this case, the method `protected function InsertHooks(string &$template, array $dependencies, array $params)` is doing the hooks of the module. In summary, you can say that only two statements are needed to nest and swap modules.
+
+### Replacements
+If you want to create parameterized global text replacements or simply want to include or replace globally set variables in an existing module template, you can do this for example as follows:
+
+**HTML-Template**
+```html
+<title>%title%</title>
+```
+
+**Module-Script**
+```php
+/**
+ * This object is a module that implements the header and all dependencies.
+ */
+class HeaderModule extends Module
+{
+    /**
+     * This method displays the module on the page.
+     */
+    function render(array $params) : string
+    {
+        $template = file_get_contents("modules/headerModule/templates/header.html");
+        parent::InsertReplacements($template, $params);
+
+        return $template;
+    }
+}
+```
+The parent object 'Modules' already offers a method for this with which such replacements in the template are very easily possible using the parameters. (`parent::InsertReplacements($template, $params);`)
+
+Note: Text replacements must always be specified in the template according to the scheme '%VAR%'. You can either set the parameters globally or pass them as parameters to the main entry point of the application. For example, you can pass them with '$_GET' or '$_POST'.
