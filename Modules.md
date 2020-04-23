@@ -57,3 +57,4 @@ The configuration file looks like the following:
     * `jsmodule` implements a dependent JavaScript document as a module.
     * `jsdefer` implements a dependent simple JavaScript and initiates it only when the page is fully loaded.
     * `module` makes the module dependent on the defined module and can then be used by the module.
+    * It is automatically detected whether the dependency is a local dependency or a CDN dependency.
