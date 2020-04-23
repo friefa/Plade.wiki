@@ -1,4 +1,4 @@
-# Modules
+## Basics
 Modules are the core of the web application.
 For example, if you want to display a new page or a small info box, you can develop them as modules and simply integrate them.
 
