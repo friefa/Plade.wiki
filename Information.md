@@ -1,4 +1,3 @@
-# Welcome to the BABOOK Wiki!
 Here you will find useful information about how to use BABOOK.
 BABOOK is a modular PHP engine which is easy to use and structure. With BABOOK you can easily use existing modules or develop your own modules to create a complete website.
 
