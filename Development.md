@@ -101,3 +101,19 @@ class HeaderModule extends Module
 The parent object 'Modules' already offers a method for this with which such replacements in the template are very easily possible using the parameters. (`parent::InsertReplacements($template, $params);`)
 
 Note: Text replacements must always be specified in the template according to the scheme '%VAR%'. You can either set the parameters globally or pass them as parameters to the main entry point of the application. For example, you can pass them with `$_GET` or `$_POST`. These transfers must also have the format above.
+
+***
+
+# Portals
+If you want to navigate from one module or from one page to another, you can easily do this with a so-called 'portal'. In principle, this works just like a hook of a module. A portal returns the href link to the specified module and can easily be applied to buttons or other html objects.
+
+Example:
+```html
+<div class="mdl-card__actions mdl-card--border">
+    <a class="mdl-button mdl-button--colored mdl-js-button mdl-js-ripple-effect" {portal.box}>
+        Get Started
+    </a>
+</div>
+```
+
+**Note:** _The portal have to be in a valid html tagline._
