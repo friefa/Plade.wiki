@@ -115,5 +115,30 @@ Example:
     </a>
 </div>
 ```
-
 **Note:** _The portal have to be in a valid html tagline._
+
+```php
+/**
+ * This module represents the main module of the web application.
+ */
+class Login extends Module
+{
+    /**
+     * This method displays the module on the website.
+     */
+    function render(array $params) : string
+    {
+        $template = file_get_contents("modules/login/templates/login.html");
+        parent::InsertPortals($template, $this->ModuleConfig->Dependencies, $params);
+
+        return $template;
+    }
+}
+```
+
+As you can see here, the mother object 'modules' already provides a method to integrate and realize all occurring 'portals'.
+
+***
+
+# Questions
+If you have any questions, you can create a ticket.
