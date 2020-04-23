@@ -100,4 +100,4 @@ class HeaderModule extends Module
 ```
 The parent object 'Modules' already offers a method for this with which such replacements in the template are very easily possible using the parameters. (`parent::InsertReplacements($template, $params);`)
 
-Note: Text replacements must always be specified in the template according to the scheme '%VAR%'. You can either set the parameters globally or pass them as parameters to the main entry point of the application. For example, you can pass them with `$_GET` or `$_POST`. These transfers must also have the above format.
+Note: Text replacements must always be specified in the template according to the scheme '%VAR%'. You can either set the parameters globally or pass them as parameters to the main entry point of the application. For example, you can pass them with `$_GET` or `$_POST`. These transfers must also have the format above.
