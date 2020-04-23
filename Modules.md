@@ -44,3 +44,16 @@ The configuration file looks like the following:
 }
 ```
 
+* `ModuleName` defines the name of the module as well as the name of the main folder of the module.
+* `Developer` defines the developer of the module.
+* `Version` defines the supported engine version of the module.
+* `Entry` defines the main file in which also the starting point of the module is selected.
+* `EntryClass` defines the class name in the start file to be initiated.
+    * Note that the `EntryClass' must be of type module (see /lib/module.php)
+* `Dependencies` defines all required dependencies of the module, these do not necessarily have to be represented in the module itself, but must at least be inheritable from another module. The following dependency types can be used:
+    * Note the following structure in the configuration: _`"Dependency":"Type"`_
+    * `css` implements the dependency as a simple stylesheet.
+    * `js` implements the dependency as a simple Javascript.
+    * `jsmodule` implements a dependent JavaScript document as a module.
+    * `jsdefer` implements a dependent simple JavaScript and initiates it only when the page is fully loaded.
+    * `module` makes the module dependent on the defined module and can then be used by the module.
