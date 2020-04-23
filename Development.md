@@ -28,3 +28,39 @@ class Login extends Module
 }
 ```
 When the module is called, it returns to the engine the template of the page to be displayed. You can feel free in the class and the method and execute and edit all the needs.
+
+### Hooks
+If you have a larger module that you can swap out into smaller modules, you must be able to nest modules within each other. To do this, you only have to define in the module template where the submodule should be located. This can also be done generically and handled by the PHP script. Statically, for example, it looks like this:
+
+```html
+/*Html-File of the main module*/
+
+{hook.example}
+```
+
+```html
+/*Html-File of the example module*/
+
+<p>Example got hooked!</p>
+```
+
+Of course you only have to specify that the module should be hooked. This is also done in the PHP script of the module:
+```php
+/**
+ * This module represents the main module of the web application.
+ */
+class Login extends Module
+{
+    /**
+     * This method displays the module on the website.
+     */
+    function render(array $params) : string
+    {
+        $template = file_get_contents("modules/login/templates/login.html");
+        parent::InsertHooks($template, $this->ModuleConfig->Dependencies, $params);
+
+        return $template;
+    }
+}
+```
+The engine already provides such interfaces and lets you nest modules within each other based on the dependencies. In this case, the method `protected function InsertHooks(string &$template, array $dependencies, array $params)` is doing the hooks of the module. In summary, you can say that only two statements are needed to nest and swap modules.
