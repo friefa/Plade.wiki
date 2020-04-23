@@ -1,7 +1,7 @@
 Here you will find useful information to develop your website with the PHP engine.
 Before you start programming modules, please read something about the [modules](https://github.com/friefa/BABOOK/wiki/Modules).
 
-### Start
+# Start
 Once you have structured and created your module you are ready to program the module.
 In your main entry class in the main document of the module, you must clearly define your entry class. This must be of the type 'Module'. Here is a small example for the definition of the class:
 ```php
@@ -14,7 +14,7 @@ This class is loaded and initialized at the beginning of the Web application. If
 
 ***
 
-### Set-Up
+# Set-Up
 Now you must implement and define all abstract methods of the given module. The only method that needs to be implemented is `function render(array $params) : string`.
 You can easily define them as follows:
 ```php
@@ -33,7 +33,7 @@ When the module is called, it returns to the engine the template of the page to 
 
 ***
 
-### Hooks
+# Hooks
 If you have a larger module that you can swap out into smaller modules, you must be able to nest modules within each other. To do this, you only have to define in the module template where the submodule should be located. This can also be done generically and handled by the PHP script. Statically, for example, it looks like this:
 
 ```html
@@ -71,7 +71,7 @@ The engine already provides such interfaces and lets you nest modules within eac
 
 ***
 
-### Replacements
+# Replacements
 If you want to create parameterized global text replacements or simply want to include or replace globally set variables in an existing module template, you can do this for example as follows:
 
 **HTML-Template**
