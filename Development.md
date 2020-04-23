@@ -12,6 +12,8 @@ class Login extends Module
 
 This class is loaded and initialized at the beginning of the Web application. If a constructor is used, it must not request any parameters.
 
+***
+
 ### Set-Up
 Now you must implement and define all abstract methods of the given module. The only method that needs to be implemented is `function render(array $params) : string`.
 You can easily define them as follows:
@@ -28,6 +30,8 @@ class Login extends Module
 }
 ```
 When the module is called, it returns to the engine the template of the page to be displayed. You can feel free in the class and the method and execute and edit all the needs.
+
+***
 
 ### Hooks
 If you have a larger module that you can swap out into smaller modules, you must be able to nest modules within each other. To do this, you only have to define in the module template where the submodule should be located. This can also be done generically and handled by the PHP script. Statically, for example, it looks like this:
@@ -64,6 +68,8 @@ class Login extends Module
 }
 ```
 The engine already provides such interfaces and lets you nest modules within each other based on the dependencies. In this case, the method `protected function InsertHooks(string &$template, array $dependencies, array $params)` is doing the hooks of the module. In summary, you can say that only two statements are needed to nest and swap modules.
+
+***
 
 ### Replacements
 If you want to create parameterized global text replacements or simply want to include or replace globally set variables in an existing module template, you can do this for example as follows:
