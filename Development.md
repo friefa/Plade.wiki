@@ -141,4 +141,4 @@ As you can see here, the mother object 'modules' already provides a method to in
 ***
 
 # Questions
-If you have any questions, you can create a ticket.
+If you have any questions, you can [create a ticket](https://github.com/friefa/BABOOK/issues/new/choose).
