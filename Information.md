@@ -1,8 +1,8 @@
-Here you will find useful information about how to use BABOOK.
-BABOOK is a modular PHP engine which is easy to use and structure. With BABOOK you can easily use existing modules or develop your own modules to create a complete website.
+Here you will find useful information about how to use Plade.
+It is a modular PHP engine which is easy to use and structure. With Plade you can easily use existing modules or develop your own modules to create a complete website.
 
 This engine is still in the development phase and does not yet include all planned functions.
-BABOOK is based on the scripting language PHP and can be run on any webspace or server.
+Plade is based on the scripting language PHP and can be run on any webspace or server.
 
 Modules are so-called plugins which can have dependencies and can use them. The modular dependency resolution service (MDS), which is already integrated, uses only the dependencies you need at the moment.
 Define your module, write how it should behave and the engine does the rest.
