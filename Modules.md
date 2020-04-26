@@ -62,4 +62,12 @@ The configuration file looks like the following:
     * It is automatically detected whether the dependency is a local dependency or a CDN dependency.
 
 ### Global variables
-You can use global variables that are either set in the application configuration or provided by the engine itself.
+You can use global variables in your module that are either set in the application configuration or provided by the engine itself.
+
+# Application configuration
+You can access the application configuration from anywhere in your module.
+
+You can call up the following configurations:
+* ```php
+ApplicationConfig::$Initialized
+```
