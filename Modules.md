@@ -61,6 +61,6 @@ The configuration file looks like the following:
     * `module` makes the module dependent on the defined module and can then be used by the module.
     * It is automatically detected whether the dependency is a local dependency or a CDN dependency.
 
-# Global variables
+## Global variables
 You can use global variables in your module that are either set in the application configuration or provided by the engine itself.
 
