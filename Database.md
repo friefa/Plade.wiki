@@ -3,3 +3,6 @@ _The interfaces use MySQLi from PHP._
 
 ### Usage of databases
 If you have already added a database to the application configuration you can use it within your module. If not then [add a database](https://github.com/friefa/Plade/wiki/Configuration).
+
+If you have already added a database you can use it like this for example:\
+`DatabaseHandler::$Databases["Name"]->Query("SELECT * FROM test");`
