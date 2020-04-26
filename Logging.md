@@ -3,7 +3,7 @@ You can log errors from anywhere. If the DebugMode is enabled the logger will al
 ### Usage
 You have access to the logger once it has been initialized.
 
-That the logger is able to log the classname to see exactly where the error occurred, the method `Log()` has the following syntax: `Logger::Log(string $logText, object $class);`
+That the logger is able to log the classname to see exactly where the error is occurred, the method `Log()` has the following syntax: `Logger::Log(string $logText, object $class);`
 
 **Variant 1: Class-Transfer**\
 If you want to write a log line within an object you can do this for example as follows:\
