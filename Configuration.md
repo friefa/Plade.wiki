@@ -25,7 +25,7 @@ You can set all global settings in the application configuration.
             "Port":"3306",
             "User":"root",
             "Password":""
-        }
+        },
 
         "Test2":
         {
