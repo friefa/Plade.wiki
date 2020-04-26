@@ -1,4 +1,5 @@
-The database is an elementary feature of the engine. The engine already provides basic interfaces to ensure easy communication between the server and the database.
+The database is an elementary feature of the engine. The engine already provides basic interfaces to ensure easy communication between the server and the database.\
 _The interfaces use MySQLi from PHP._
 
 ### Usage of databases
+If you have already added a database to the application configuration you can use it within your module. If not then [add a database](https://github.com/friefa/Plade/wiki/Configuration).
