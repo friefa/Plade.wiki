@@ -5,7 +5,7 @@ You have access to the logger once it has been initialized.
 
 That the logger is able to log the class name to see exactly where the error occurred, the method `Log()` has the following syntax: `Logger::Log(string $logText, object $class);`
 
-Variant 1: Class-Transfer
+**Variant 1: Class-Transfer**
 If you want to write a log line within an object you can do this for example as follows:
 `Logger::Log("An error has occurred", $this);`
 
