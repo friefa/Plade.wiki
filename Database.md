@@ -6,3 +6,11 @@ If you have already added a database to the application configuration you can us
 
 If you have already added a database you can use it like this for example:\
 `DatabaseHandler::$Databases["Name"]->Query("SELECT * FROM test");`
+
+**Note:** _As is the case by default, the DatabaseHandler must also be correctly initialized beforehand:_\
+```php
+        // Initialize the engine
+        ApplicationConfig::Init();
+        Logger::Init(ApplicationConfig::$LogFile);
+        DatabaseHandler::Init(ApplicationConfig::$Databases);
+```
