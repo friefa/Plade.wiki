@@ -69,7 +69,10 @@ You can access the application configuration from anywhere in your module.
 
 You can call up the following configurations:
 * `ApplicationConfig::$Initialized` (Indicates whether the configuration was successfully initialized)
-* `` ()
-* `` ()
-* `` ()
-* `` ()
+* `ApplicationConfig::$EngineVersion` (Specifies the current engine version as string)
+* `ApplicationConfig::$EntryModule` (Determines the entry or standard module of the application)
+* `ApplicationConfig::$DebugMode` (Specifies whether the DebugMode is activated)
+* `ApplicationConfig::$IpLogging` (Indicates whether logging of the Ip's is activated)
+* `ApplicationConfig::$LogFile` (Specifies where the log file should be saved)
+* `ApplicationConfig::$Databases["DatabaseName"]` (Provides all set database connections by name)
+* `ApplicationConfig::$Replacements["%ExampleReplacement%"]` (Provides all text replacements)
