@@ -25,13 +25,15 @@ The folder always has the following structure:
 ### Configuration
 The configuration of a module is always defined in the `config.json'.
 The name of the main folder of the module together with the naming convention defined in the configuration file determines the name of the module. With this name the module can be used, retrieved and called later.
+The version of a module must match the engine used version. If a new version is released, the versions of the written modules can be adjusted, as long as no breaking changes have been made.
+The aim is to identify older modules and to adapt them to the new version if necessary.
 
 The configuration file looks like the following:
 ```json
 {
     "ModuleName":"yourModule",
     "Developer":"Your Name Here",
-    "Version":"0.0.1",
+    "Version":"0.0.3",
     "Entry":"yourModule.php",
     "EntryClass":"YourModule",
     "Dependencies":
@@ -58,3 +60,6 @@ The configuration file looks like the following:
     * `jsdefer` implements a dependent simple JavaScript and initiates it only when the page is fully loaded.
     * `module` makes the module dependent on the defined module and can then be used by the module.
     * It is automatically detected whether the dependency is a local dependency or a CDN dependency.
+
+### Global variables
+You can use global variables that are either set in the application configuration or provided by the engine itself.
