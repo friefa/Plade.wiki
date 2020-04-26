@@ -20,7 +20,7 @@ DatabaseHandler::Init(ApplicationConfig::$Databases);
 ***
 
 ### Repository
-You the standard interface is the interface between each entity and the database.\
+The standard interface is the interface between each entity and the database.\
 An entity must implement the following methods:
 ```php
 public abstract function Add(object &$obj); // Adds an objekt to the database table and may update the id of the referenced object 
