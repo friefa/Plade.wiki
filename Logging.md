@@ -1,6 +1,6 @@
 You can log errors from anywhere. If the DebugMode is enabled the logger will also log the errors on the page. Otherwise it writes this log file only which is predefined in the application configuration.
 
-### Use
+### Usage
 You have access to the logger once it has been initialized.
 
 That the logger is able to log the class name to see exactly where the error occurred, the method `Log()` has the following syntax: `Logger::Log(string $logText, object $class);`
