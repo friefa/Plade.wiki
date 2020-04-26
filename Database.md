@@ -26,6 +26,6 @@ An entity must implement the following methods:
 public abstract function Add(object $obj); // Adds an objekt to the database table
 public abstract function Delete(object $obj); // Deletes an object in the database table
 public abstract function Update(object $obj); // Updates an object in the database table
-public abstract function Select(object &$obj); // Selects and loads an object from the database table by reference
+public abstract function Select(object &$obj); // Selects and loads an object from the database table by reference and updates the referenced object
 public abstract function SelectWhere($obj) : array; // Select multiple object from the database table by a reference object
 ```
