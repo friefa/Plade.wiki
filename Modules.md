@@ -68,6 +68,8 @@ You can use global variables in your module that are either set in the applicati
 You can access the application configuration from anywhere in your module.
 
 You can call up the following configurations:
-* ```php
-ApplicationConfig::$Initialized
-```
+* `ApplicationConfig::$Initialized` (Indicates whether the configuration was successfully initialized)
+* `` ()
+* `` ()
+* `` ()
+* `` ()
