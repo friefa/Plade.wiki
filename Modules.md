@@ -61,18 +61,6 @@ The configuration file looks like the following:
     * `module` makes the module dependent on the defined module and can then be used by the module.
     * It is automatically detected whether the dependency is a local dependency or a CDN dependency.
 
-### Global variables
+# Global variables
 You can use global variables in your module that are either set in the application configuration or provided by the engine itself.
 
-# Application configuration
-You can access the application configuration from anywhere in your module.
-
-You can call up the following configurations:
-* `ApplicationConfig::$Initialized` (Indicates whether the configuration was successfully initialized)
-* `ApplicationConfig::$EngineVersion` (Specifies the current engine version as string)
-* `ApplicationConfig::$EntryModule` (Determines the entry or standard module of the application)
-* `ApplicationConfig::$DebugMode` (Specifies whether the DebugMode is activated)
-* `ApplicationConfig::$IpLogging` (Indicates whether logging of the Ip's is activated)
-* `ApplicationConfig::$LogFile` (Specifies where the log file should be saved)
-* `ApplicationConfig::$Databases["DatabaseName"]` (Provides all set database connections by name)
-* `ApplicationConfig::$Replacements["%ExampleReplacement%"]` (Provides all text replacements)
