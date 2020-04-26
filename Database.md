@@ -9,8 +9,8 @@ If you have already added a database you can use it like this for example:\
 
 **Note:** _As is the case by default, the DatabaseHandler must also be correctly initialized beforehand:_\
 ```php
-        // Initialize the engine
-        ApplicationConfig::Init();
-        Logger::Init(ApplicationConfig::$LogFile);
-        DatabaseHandler::Init(ApplicationConfig::$Databases);
+// Initialize the engine
+ApplicationConfig::Init();
+Logger::Init(ApplicationConfig::$LogFile);
+DatabaseHandler::Init(ApplicationConfig::$Databases);
 ```
