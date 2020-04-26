@@ -29,3 +29,17 @@ public abstract function Update(object $obj); // Updates an object in the databa
 public abstract function Select(object &$obj); // Selects and loads an object from the database table by reference and updates the referenced object
 public abstract function SelectWhere($obj) : array; // Select multiple object from the database table by a reference object
 ```
+
+***
+
+### Example implementation
+_Here is an example of how to provide an interface for an object:_
+
+**Person**
+```php
+class Person
+{
+    public int $Id;
+    public string $Name;
+}
+```
