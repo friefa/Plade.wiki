@@ -1,1 +1,1 @@
-Plade 0.0.3 (modular PHP-Engine)
+Plade 0.0.4 (modular PHP-Engine)
