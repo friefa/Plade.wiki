@@ -43,6 +43,24 @@ The configuration file looks like the following:
         "https://code.getmdl.io/1.3.0/material.indigo-pink.min.css":"css",
         "https://code.getmdl.io/1.3.0/material.min.js":"js"
     }
+    "Meta":
+    {
+        "tag":
+        {
+            "name":"description",
+            "content":"Example"
+        },
+        "tag2":
+        {
+            "name":"keywords",
+            "content":"Example, example"
+        },
+        "tag3":
+        {
+            "http-equiv":"refresh",
+            "content":"3"
+        }
+    }
 }
 ```
 
@@ -60,7 +78,7 @@ The configuration file looks like the following:
     * `jsdefer` implements a dependent simple JavaScript and initiates it only when the page is fully loaded.
     * `module` makes the module dependent on the defined module and can then be used by the module.
     * It is automatically detected whether the dependency is a local dependency or a CDN dependency.
-
+* `Meta` defines for the specific module a html base meta tag.
 ## Global variables
 You can use global variables in your module that are either set in the application configuration or provided by the engine itself.
 
