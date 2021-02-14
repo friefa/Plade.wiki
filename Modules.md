@@ -42,7 +42,7 @@ The configuration file looks like the following:
         "https://fonts.googleapis.com/icon?family=Material+Icons":"css",
         "https://code.getmdl.io/1.3.0/material.indigo-pink.min.css":"css",
         "https://code.getmdl.io/1.3.0/material.min.js":"js"
-    }
+    },
     "Meta":
     {
         "tag":
