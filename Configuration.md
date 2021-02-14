@@ -14,31 +14,30 @@ You can set all global settings in the application configuration.
         "applicationName":"Plade",
         "applicationDeveloper":"Fabian Friedl",
         "githubLink":"https://github.com/friefa/BABOOK/"
-    },    
-
-    "Databases":
-    {
-        "Test":
-        {
-            "Database":"test",
-            "Host":"127.0.0.1",
-            "Port":"3306",
-            "User":"root",
-            "Password":""
-        },
-
-        "Test2":
-        {
-            "Database":"test2",
-            "Host":"123.45.23.1",
-            "Port":"3306",
-            "User":"root",
-            "Password":"123456"
-        }
-
     }
 }
 ```
+# Database set-up
+For some security reasons, the database creditionals are written in a PHP-Script file called databases.php. This can look like this:
+```php
+const Databases = array(
+        "Test" => array(
+            "Name" => "test", 
+            "Host" => "127.0.0.1",
+            "Port" => "3306",
+            "User" => "root",
+            "Password" => ""
+            ),
+        "Test2" => array(
+            "Name" => "test", 
+            "Host" => "127.0.0.1",
+            "Port" => "3306",
+            "User" => "root",
+            "Password" => ""
+            )
+    );
+```
+
 
 ## Access
 You can access the application configuration from anywhere in your module.
