@@ -17,7 +17,7 @@ You can set all global settings in the application configuration.
     }
 }
 ```
-# Database set-up
+## Database set-up
 For some security reasons, the database creditionals are written in a PHP-Script file called databases.php. This can look like this:
 ```php
 const Databases = array(
