@@ -1,7 +1,7 @@
 ## Set-Up
 You can set all global settings in the application configuration.
 
-### Basic setup
+## Basic setup
 ```json
 {
     "EngineVersion":"0.0.3",
